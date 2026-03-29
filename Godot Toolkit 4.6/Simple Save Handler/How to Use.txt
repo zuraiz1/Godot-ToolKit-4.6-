@@ -1,0 +1,11 @@
+This is only a simple script, with comments explaining most things.
+
+Make a Node and apply this script to it,
+make it an autoload to accsess it from anywhere in the program
+
+use :
+load_all_data()     		|     To initiallize the data already stored [ This is already done by default at start]
+save_value(Name,Data)      	|     To save a value to the file with key "Name"
+get_value(Name)       	|     To read the value with key "Name" from the file
+delete_value()     		|     To delete the specific attribute 
+clear_all_data()    		|     To wipe the whole save

@@ -1,0 +1,9 @@
+Website:
+https://godotshaders.com/shader/universal-transition-shader/
+
+Explaination Video:
+https://youtu.be/PtBZs7OvR2Y?si=MYCBlDtk6Yanu006
+
+Steps:
+Add it to any canvas item as a shader. 
+Tweek the settings, And make an animation using the animation player node
